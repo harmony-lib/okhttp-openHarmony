@@ -1,0 +1,40 @@
+# Logs
+logs/
+*.log
+
+# PID files
+pids/
+*.pid
+
+# Node modules
+node_modules/
+package-lock.json
+
+# Uploaded files
+server/ohos_axios_server/upload/*
+!server/ohos_axios_server/upload/.gitkeep
+
+# Build files
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
+
+# Certificate private keys (keep .crt public, but secure .key files)
+*.key
+!server/*/cert/.gitkeep
+
+# Go
+server/ohos_mqtt_server/mqtt_server

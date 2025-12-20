@@ -1,0 +1,34 @@
+{
+  "types": "",
+  "keywords": [
+    "httpclient",
+    "OpenHarmony",
+    "Sync and Async calls",
+    "HarmonyOS",
+    "okhttp"
+  ],
+  "author": "SettZhao",
+  "description": "httpclient is a efficient HTTP client for OpenHarmony.",
+  "ohos": {
+    "org": "opensource"
+  },
+  "main": "index.ts",
+  "repository": "https://gitcode.com/openharmony-tpc/okhttp",
+  "type": "module",
+  "version": "1.0.0-rc.0",
+  "dependencies": {
+    "fflate": "^0.8.2",
+    "liblibrary.so": "file:./src/main/cpp/types/liblibrary"
+  },
+  "tags": [
+    "Network",
+    "Tool"
+  ],
+  "license": "Apache License 2.0",
+  "devDependencies": {},
+  "name": "@harmony-lib/okhttp",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dynamicDependencies": {}
+}

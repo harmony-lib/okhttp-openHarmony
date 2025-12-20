@@ -1,0 +1,19 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Request",
+    "pages/Request/Request.Http",
+    "pages/Request/Request.Https.OneWayAuth",
+    "pages/Request/Request.Https.TwoWayAuth.NoPsd",
+    "pages/Request/Request.Https.TwoWayAuth.Psd",
+    "pages/Proxy/Proxy.Http",
+    "pages/Proxy/Proxy.Https",
+    "pages/Proxy/Proxy.Socks.Http",
+    "pages/Proxy/Proxy.Socks.Https",
+    "pages/Proxys",
+    "pages/benchmark",
+    "pages/CancelRequest",
+    "pages/WebSocket",
+    "pages/EventListenRequest"
+  ]
+}
