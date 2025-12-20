@@ -10,10 +10,10 @@
   "author": "SettZhao",
   "description": "httpclient is a efficient HTTP client for OpenHarmony.",
   "ohos": {
-    "org": "opensource"
+    "org": "harmony-lib"
   },
   "main": "index.ts",
-  "repository": "https://gitcode.com/openharmony-tpc/okhttp",
+  "repository": "https://github.com/SettZhao/okhttp-openHarmony",
   "type": "module",
   "version": "1.0.0-rc.0",
   "dependencies": {
