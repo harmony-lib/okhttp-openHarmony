@@ -1,11 +1,11 @@
 {
   "types": "",
   "keywords": [
-    "httpclient",
+    "okhttp",
     "OpenHarmony",
-    "Sync and Async calls",
+    "HTTP",
     "HarmonyOS",
-    "okhttp"
+    "Request"
   ],
   "author": "SettZhao",
   "description": "httpclient is a efficient HTTP client for OpenHarmony.",
