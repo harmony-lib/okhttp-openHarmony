@@ -157,12 +157,12 @@ export class MultipartBody extends RequestBody {
 
 
   static Builder = class{
-    private boundary: string
-    private type = MultipartBody.MIXED
-    private parts: Array<Part> = []
+    #boundary: string
+    #type = MultipartBody.MIXED
+    #parts: Array<Part> = []
 
     constructor(boundary: string = util.generateRandomUUID(true)){
-      this.boundary = boundary
+      this.#boundary = boundary
     }
 
     /**
@@ -171,7 +171,7 @@ export class MultipartBody extends RequestBody {
      */
     setType(type: MediaType): this {
       kotlinRequire(type.type === "multipart", `multipart != ${type}`)
-      this.type = type
+      this.#type = type
       return this
     }
     addPart(body: RequestBody): this
@@ -180,11 +180,11 @@ export class MultipartBody extends RequestBody {
     /** Add a part to the body. */
     addPart(var1: RequestBody | Part | Headers, body?: RequestBody): this {
       if (var1 instanceof RequestBody) {
-        this.parts.push(Part.create(var1))
+        this.#parts.push(Part.create(var1))
       } else if (var1 instanceof Part) {
-        this.parts.push(var1)
+        this.#parts.push(var1)
       } else if (var1 instanceof Headers) {
-        this.parts.push(Part.create(var1, body!))
+        this.#parts.push(Part.create(var1, body!))
       }
       return this
     }
@@ -202,8 +202,8 @@ export class MultipartBody extends RequestBody {
 
     /** Assemble the specified parts into a request body. */
     build(): MultipartBody {
-      kotlinCheck(this.parts.length !== 0, "Multipart body must have at least one part.")
-      return new MultipartBody(this.boundary, this.type, this.parts)
+      kotlinCheck(this.#parts.length !== 0, "Multipart body must have at least one part.")
+      return new MultipartBody(this.#boundary, this.#type, this.#parts)
     }
   }
 }
