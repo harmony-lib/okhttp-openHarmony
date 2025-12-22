@@ -8,10 +8,7 @@
     "Request"
   ],
   "author": "SettZhao",
-  "description": "httpclient is a efficient HTTP client for OpenHarmony.",
-  "ohos": {
-    "org": "harmony-lib"
-  },
+  "description": "okhttp is a efficient HTTP client for OpenHarmony.",
   "main": "index.ts",
   "repository": "https://github.com/SettZhao/okhttp-openHarmony",
   "type": "module",

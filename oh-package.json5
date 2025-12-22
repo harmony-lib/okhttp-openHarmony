@@ -5,11 +5,6 @@
     "@ohos/hypium": "1.0.6"
   },
   "name": "okhttp",
-  "ohos": {
-    "org": "harmony-lib",
-    "directoryLevel": "project",
-    "buildTool": "hvigor"
-  },
   "description": "example description",
   "repository": "",
   "version": "1.0.0-rc.0",

@@ -2,11 +2,6 @@
   "license": "ISC",
   "devDependencies": {},
   "name": "entry",
-  "ohos": {
-    "org": "harmony-lib",
-    "directoryLevel": "module",
-    "buildTool": "hvigor"
-  },
   "description": "Sample app usage for OpenHarmony httpclient library",
   "repository": "",
   "version": "1.0.0-rc.0",
