@@ -6,6 +6,6 @@
         "Version Number": "v4.9.3",
         "Owner": "1293451537@qq.com",
         "Upstream URL": "https://github.com/square/okhttp",
-        "Description": "Meticulous HTTP client for OpenHarmony."
+        "Description": "okhttp is an HTTP client for OpenHarmony."
     }
 ]
