@@ -7,6 +7,6 @@
   "name": "okhttp",
   "description": "example description",
   "repository": "",
-  "version": "1.0.0-rc.0",
+  "version": "1.0.0",
   "dependencies": {},
 }

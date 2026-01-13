@@ -3,10 +3,28 @@
   "buildOption": {
     "externalNativeOptions": {
       "path": "./src/main/cpp/CMakeLists.txt",
-      "arguments": "",
-      "cppFlags": "",
+      "arguments": "-DCMAKE_SKIP_RPATH=TRUE",
+      "abiFilters": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "cppFlags": ""
     }
   },
+  "buildOptionSet": [
+    {
+      "name": "release",
+      "externalNativeOptions": {
+        "arguments": "-DCMAKE_BUILD_TYPE=Release"
+      },
+    },
+    {
+      "name": "debug",
+      "externalNativeOptions": {
+        "arguments": "-DCMAKE_BUILD_TYPE=Release"
+      },
+    }
+  ],
   "targets": [
     {
       "name": "default"

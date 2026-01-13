@@ -4,7 +4,7 @@
   "name": "entry",
   "description": "Sample app usage for OpenHarmony httpclient library",
   "repository": "",
-  "version": "1.0.0-rc.0",
+  "version": "1.0.0",
   "dependencies": {
     "@ohos/crypto-js": "^2.0.2",
     "@harmony-lib/okhttp": "file:../library",

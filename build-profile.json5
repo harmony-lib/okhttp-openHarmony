@@ -1,26 +1,15 @@
 {
   "app": {
     "signingConfigs": [
-      {
-        "name": "default",
-        "type": "HarmonyOS",
-        "material": {
-          "certpath": "C:/Users/zhf/.ohos/config/default_httpclient-connectionPool_gDj1NXiWVsKShzHeyqoCG4j7LzC0ykfXjD6cCVnmjas=.cer",
-          "keyAlias": "debugKey",
-          "keyPassword": "0000001BF96C18193B811A86F1FEDA57E98D8F2117F1C3BC3FCE450CFD73764B1C6C7A5D7987DEC9AA3A81",
-          "profile": "C:/Users/zhf/.ohos/config/default_httpclient-connectionPool_gDj1NXiWVsKShzHeyqoCG4j7LzC0ykfXjD6cCVnmjas=.p7b",
-          "signAlg": "SHA256withECDSA",
-          "storeFile": "C:/Users/zhf/.ohos/config/default_httpclient-connectionPool_gDj1NXiWVsKShzHeyqoCG4j7LzC0ykfXjD6cCVnmjas=.p12",
-          "storePassword": "0000001B308E104B6528C87F1F62F6E2E5D774B5A942D12A7D4983285C8EB5EA550730D4C68388E7CD5E10"
-        }
-      }
     ],
     "products": [
       {
         "name": "default",
         "signingConfig": "default",
-        "compatibleSdkVersion": "5.1.1(19)",
-        "runtimeOS": "HarmonyOS"
+        "compatibleSdkVersion": 12,
+        "compileSdkVersion": 18,
+        "runtimeOS": "OpenHarmony",
+        // harmonyos设备需设置runtimeOS为HarmonyOS并修改sdkVersion
       }
     ],
     "buildModeSet": [

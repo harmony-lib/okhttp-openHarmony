@@ -2,9 +2,8 @@
     {
         "Name": "OKhttp",
         "License": "Apache-2.0 License",
-        "License File": "LICENSE",
+        "License File": "https://github.com/square/okhttp/blob/master/LICENSE.txt",
         "Version Number": "v4.9.3",
-        "Owner": "1293451537@qq.com",
         "Upstream URL": "https://github.com/square/okhttp",
         "Description": "okhttp is an HTTP client for OpenHarmony."
     }

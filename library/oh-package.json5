@@ -12,7 +12,7 @@
   "main": "index.ts",
   "repository": "https://github.com/SettZhao/okhttp-openHarmony",
   "type": "module",
-  "version": "1.0.0-rc.0",
+  "version": "1.0.0",
   "dependencies": {
     "fflate": "^0.8.2",
     "liblibrary.so": "file:./src/main/cpp/types/liblibrary"
