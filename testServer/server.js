@@ -662,6 +662,60 @@ app.get('/tpc/redirect', (req, res) => {
   res.redirect('/tpc/get');
 });
 
+
+/**
+ * @swagger
+ * /tpc/redirectMultiple:
+ *   get:
+ *     summary: 多次重定向测试
+ *     description: 根据指定的次数进行多次重定向，用于测试客户端的重定向跟踪能力
+ *     tags: [Basic]
+ *     parameters:
+ *       - in: query
+ *         name: count
+ *         schema:
+ *           type: integer
+ *           minimum: 0
+ *           default: 3
+ *         description: 重定向次数（0表示不重定向，直接返回结果）
+ *     responses:
+ *       302:
+ *         description: 重定向响应
+ *       200:
+ *         description: 最终响应（当重定向次数为0时）
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: object
+ *               properties:
+ *                 method:
+ *                   type: string
+ *                   example: GET
+ *                 message:
+ *                   type: string
+ *                   example: 重定向结束
+ *                 redirectCount:
+ *                   type: integer
+ *                   example: 0
+ */
+app.get('/tpc/redirectMultiple', (req, res) => {
+  const count = parseInt(req.query.count) || 3;
+  
+  if (count <= 0) {
+    // 重定向结束，返回最终结果
+    res.json({
+      method: req.method,
+      message: '重定向结束',
+      redirectCount: 0,
+      timestamp: new Date().toISOString()
+    });
+  } else {
+    // 继续重定向，次数减1
+    const newCount = count - 1;
+    res.redirect(`/tpc/redirectMultiple?count=${newCount}`);
+  }
+});
+
 /**
  * @swagger
  * /tpc/getGzip:
