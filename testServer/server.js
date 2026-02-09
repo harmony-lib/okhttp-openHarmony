@@ -699,7 +699,9 @@ app.get('/tpc/redirect', (req, res) => {
  *                   example: 0
  */
 app.get('/tpc/redirectMultiple', (req, res) => {
-  const count = parseInt(req.query.count) || 3;
+  // 正确处理 count=0 的情况，避免 0 被当作 falsy 值
+  const countParam = req.query.count;
+  const count = countParam !== undefined ? parseInt(countParam) : 3;
   
   if (count <= 0) {
     // 重定向结束，返回最终结果
