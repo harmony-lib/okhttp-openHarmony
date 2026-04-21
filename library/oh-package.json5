@@ -10,9 +10,9 @@
   "author": "SettZhao",
   "description": "okhttp is a efficient HTTP client for OpenHarmony.",
   "main": "index.ts",
-  "repository": "https://github.com/SettZhao/okhttp-openHarmony",
+  "repository": "https://gitcode.com/harmony-lib/okhttp-openHarmony",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": {
     "fflate": "^0.8.2",
     "liblibrary.so": "file:./src/main/cpp/types/liblibrary"

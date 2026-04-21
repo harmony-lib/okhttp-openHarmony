@@ -384,6 +384,6 @@ const client = new OkHttpClient.Builder()
 
 ## 🤝 贡献与支持
 
-- **GitHub/GitCode 仓库**: [https://github.com/SettZhao/okhttp-openHarmony](https://github.com/SettZhao/okhttp-openHarmony)
+- **GitCode 仓库**: [https://gitcode.com/harmony-lib/okhttp-openHarmony](https://gitcode.com/harmony-lib/okhttp-openHarmony)
 - **问题反馈**: 请提交 Issue
 - **欢迎贡献**: 提交 Pull Request

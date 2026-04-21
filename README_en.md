@@ -384,6 +384,6 @@ This project is licensed under the **Apache License 2.0**. See the [LICENSE](LIC
 
 ## 🤝 Contributing & Support
 
-- **GitHub/GitCode Repository**: [https://github.com/SettZhao/okhttp-openHarmony](https://github.com/SettZhao/okhttp-openHarmony)
+- **GitCode Repository**: [https://gitcode.com/harmony-lib/okhttp-openHarmony](https://gitcode.com/harmony-lib/okhttp-openHarmony)
 - **Issue Reporting**: Please submit an Issue
 - **Contributions Welcome**: Submit a Pull Request
